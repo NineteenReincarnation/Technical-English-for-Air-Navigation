@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <rect width="640" height="420" fill="#ffffff"/>
+  <defs>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#0f172a"/>
+    </marker>
+  </defs>
+
+  <!-- Orthogonal reference planes centered around (320,190) -->
+  <!-- Horizontal plane -->
+  <polygon points="150,235 340,145 495,215 305,305" fill="#f8fafc" fill-opacity="0.7" stroke="#64748b" stroke-width="1.5"/>
+  <!-- Plane of rotation (tilted NW-SE) -->
+  <polygon points="225,75 415,165 415,310 225,220" fill="#e0f2fe" fill-opacity="0.5" stroke="#0284c7" stroke-width="1.5"/>
+  <!-- Plane of precession / force (SW-NE) -->
+  <polygon points="225,165 415,75 415,220 225,310" fill="#fef3c7" fill-opacity="0.35" stroke="#d97706" stroke-width="1.5"/>
+
+  <!-- Gyro rotor disk -->
+  <g transform="translate(320,190)">
+    <ellipse cx="0" cy="0" rx="34" ry="52" transform="rotate(-18)" fill="#64748b" stroke="#0f172a" stroke-width="2.5"/>
+    <ellipse cx="6" cy="2" rx="32" ry="50" transform="rotate(-18)" fill="#94a3b8" stroke="#0f172a" stroke-width="2"/>
+    <ellipse cx="6" cy="2" rx="14" ry="22" transform="rotate(-18)" fill="#e2e8f0" stroke="#0f172a" stroke-width="1.5"/>
+    <!-- Axle -->
+    <line x1="-58" y1="24" x2="62" y2="-26" stroke="#1e293b" stroke-width="7" stroke-linecap="round"/>
+    <!-- Rotation curved arrow -->
+    <path d="M32,-28 A46,60 -18 0,1 38,34" fill="none" stroke="#0f172a" stroke-width="2.5" marker-end="url(#arrDark)"/>
+    <text x="48" y="40" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#0f172a">Rotation</text>
+    <text x="48" y="55" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#475569">旋转方向</text>
+  </g>
+
+  <!-- Applied Force Arrow (pushing from left onto top/axle) -->
+  <line x1="125" y1="255" x2="215" y2="212" stroke="#dc2626" stroke-width="5" marker-end="url(#arrRed)"/>
+  <text x="108" y="275" font-family="Arial,sans-serif" font-size="14" font-weight="bold" fill="#dc2626">Force</text>
+  <text x="108" y="292" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#dc2626">外力 (偏转力)</text>
+
+  <!-- Precession Arrow (90 deg ahead in rotation) -->
+  <line x1="485" y1="265" x2="405" y2="225" stroke="#2563eb" stroke-width="5" marker-end="url(#arrBlue)"/>
+  <text x="488" y="275" font-family="Arial,sans-serif" font-size="14" font-weight="bold" fill="#2563eb">Precession</text>
+  <text x="488" y="292" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#2563eb">进动方向 (超前90°)</text>
+
+  <!-- Plane Labels -->
+  <text x="230" y="64" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#0369a1">Plane of rotation 旋转平面</text>
+  <text x="358" y="64" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#b45309">Plane of force 作用力平面</text>
+  <text x="430" y="135" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#475569">Plane of precession</text>
+  <text x="430" y="150" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#475569">进动平面</text>
+
+  <!-- Caption -->
+  <text x="320" y="380" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Fig. 6-6 Precession of a gyroscope resulting from an applied deflective force</text>
+  <text x="320" y="400" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#475569">图 6-6 施加偏转力所产生的陀螺进动</text>
+</svg>

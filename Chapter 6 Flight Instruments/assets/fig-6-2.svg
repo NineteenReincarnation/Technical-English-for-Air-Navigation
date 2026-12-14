@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 340" width="380" height="340">
+  <rect width="380" height="340" fill="#ffffff"/>
+  <rect x="45" y="15" width="250" height="240" rx="22" fill="#1f2937" stroke="#111827" stroke-width="3"/>
+  <!-- Corner screws -->
+  <circle cx="67" cy="37" r="9" fill="#374151" stroke="#9ca3af" stroke-width="1.5"/>
+  <circle cx="273" cy="37" r="9" fill="#374151" stroke="#9ca3af" stroke-width="1.5"/>
+  <circle cx="273" cy="233" r="9" fill="#374151" stroke="#9ca3af" stroke-width="1.5"/>
+  <!-- Baro knob bottom left -->
+  <circle cx="72" cy="228" r="18" fill="#374151" stroke="#d1d5db" stroke-width="2"/>
+  <circle cx="72" cy="228" r="12" fill="#1f2937" stroke="#9ca3af" stroke-width="1.2"/>
+
+  <!-- Dial face -->
+  <circle cx="170" cy="135" r="106" fill="#111827" stroke="#d1d5db" stroke-width="2"/>
+  <line x1="170.0" y1="37.0" x2="170.0" y2="55.0" stroke="#f9fafb" stroke-width="2.2"/><text x="170.0" y="72.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="bold" fill="#f9fafb">0</text><line x1="182.3" y1="37.8" x2="181.0" y2="47.7" stroke="#f9fafb" stroke-width="1.2"/><line x1="194.4" y1="40.1" x2="191.9" y2="49.8" stroke="#f9fafb" stroke-width="1.2"/><line x1="206.1" y1="43.9" x2="202.4" y2="53.2" stroke="#f9fafb" stroke-width="1.2"/><line x1="217.2" y1="49.1" x2="212.4" y2="57.9" stroke="#f9fafb" stroke-width="1.2"/><line x1="227.6" y1="55.7" x2="217.0" y2="70.3" stroke="#f9fafb" stroke-width="2.2"/><text x="210.0" y="85.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="bold" fill="#f9fafb">1</text><line x1="237.1" y1="63.6" x2="230.2" y2="70.9" stroke="#f9fafb" stroke-width="1.2"/><line x1="245.5" y1="72.5" x2="237.8" y2="78.9" stroke="#f9fafb" stroke-width="1.2"/><line x1="252.7" y1="82.5" x2="244.3" y2="87.8" stroke="#f9fafb" stroke-width="1.2"/><line x1="258.7" y1="93.3" x2="249.6" y2="97.5" stroke="#f9fafb" stroke-width="1.2"/><line x1="263.2" y1="104.7" x2="246.1" y2="110.3" stroke="#f9fafb" stroke-width="2.2"/><text x="234.7" y="119.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="bold" fill="#f9fafb">2</text><line x1="266.3" y1="116.6" x2="256.4" y2="118.5" stroke="#f9fafb" stroke-width="1.2"/><line x1="267.8" y1="128.8" x2="257.8" y2="129.5" stroke="#f9fafb" stroke-width="1.2"/><line x1="267.8" y1="141.2" x2="257.8" y2="140.5" stroke="#f9fafb" stroke-width="1.2"/><line x1="266.3" y1="153.4" x2="256.4" y2="151.5" stroke="#f9fafb" stroke-width="1.2"/><line x1="263.2" y1="165.3" x2="246.1" y2="159.7" stroke="#f9fafb" stroke-width="2.2"/><text x="234.7" y="161.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="bold" fill="#f9fafb">3</text><line x1="258.7" y1="176.7" x2="249.6" y2="172.5" stroke="#f9fafb" stroke-width="1.2"/><line x1="252.7" y1="187.5" x2="244.3" y2="182.2" stroke="#f9fafb" stroke-width="1.2"/><line x1="245.5" y1="197.5" x2="237.8" y2="191.1" stroke="#f9fafb" stroke-width="1.2"/><line x1="237.1" y1="206.4" x2="230.2" y2="199.1" stroke="#f9fafb" stroke-width="1.2"/><line x1="227.6" y1="214.3" x2="217.0" y2="199.7" stroke="#f9fafb" stroke-width="2.2"/><text x="210.0" y="195.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="bold" fill="#f9fafb">4</text><line x1="217.2" y1="220.9" x2="212.4" y2="212.1" stroke="#f9fafb" stroke-width="1.2"/><line x1="206.1" y1="226.1" x2="202.4" y2="216.8" stroke="#f9fafb" stroke-width="1.2"/><line x1="194.4" y1="229.9" x2="191.9" y2="220.2" stroke="#f9fafb" stroke-width="1.2"/><line x1="182.3" y1="232.2" x2="181.0" y2="222.3" stroke="#f9fafb" stroke-width="1.2"/><line x1="170.0" y1="233.0" x2="170.0" y2="215.0" stroke="#f9fafb" stroke-width="2.2"/><text x="170.0" y="208.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="bold" fill="#f9fafb">5</text><line x1="157.7" y1="232.2" x2="159.0" y2="222.3" stroke="#f9fafb" stroke-width="1.2"/><line x1="145.6" y1="229.9" x2="148.1" y2="220.2" stroke="#f9fafb" stroke-width="1.2"/><line x1="133.9" y1="226.1" x2="137.6" y2="216.8" stroke="#f9fafb" stroke-width="1.2"/><line x1="122.8" y1="220.9" x2="127.6" y2="212.1" stroke="#f9fafb" stroke-width="1.2"/><line x1="112.4" y1="214.3" x2="123.0" y2="199.7" stroke="#f9fafb" stroke-width="2.2"/><text x="130.0" y="195.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="bold" fill="#f9fafb">6</text><line x1="102.9" y1="206.4" x2="109.8" y2="199.1" stroke="#f9fafb" stroke-width="1.2"/><line x1="94.5" y1="197.5" x2="102.2" y2="191.1" stroke="#f9fafb" stroke-width="1.2"/><line x1="87.3" y1="187.5" x2="95.7" y2="182.2" stroke="#f9fafb" stroke-width="1.2"/><line x1="81.3" y1="176.7" x2="90.4" y2="172.5" stroke="#f9fafb" stroke-width="1.2"/><line x1="76.8" y1="165.3" x2="93.9" y2="159.7" stroke="#f9fafb" stroke-width="2.2"/><text x="105.3" y="161.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="bold" fill="#f9fafb">7</text><line x1="73.7" y1="153.4" x2="83.6" y2="151.5" stroke="#f9fafb" stroke-width="1.2"/><line x1="72.2" y1="141.2" x2="82.2" y2="140.5" stroke="#f9fafb" stroke-width="1.2"/><line x1="72.2" y1="128.8" x2="82.2" y2="129.5" stroke="#f9fafb" stroke-width="1.2"/><line x1="73.7" y1="116.6" x2="83.6" y2="118.5" stroke="#f9fafb" stroke-width="1.2"/><line x1="76.8" y1="104.7" x2="93.9" y2="110.3" stroke="#f9fafb" stroke-width="2.2"/><text x="105.3" y="119.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="bold" fill="#f9fafb">8</text><line x1="81.3" y1="93.3" x2="90.4" y2="97.5" stroke="#f9fafb" stroke-width="1.2"/><line x1="87.3" y1="82.5" x2="95.7" y2="87.8" stroke="#f9fafb" stroke-width="1.2"/><line x1="94.5" y1="72.5" x2="102.2" y2="78.9" stroke="#f9fafb" stroke-width="1.2"/><line x1="102.9" y1="63.6" x2="109.8" y2="70.9" stroke="#f9fafb" stroke-width="1.2"/><line x1="112.4" y1="55.7" x2="123.0" y2="70.3" stroke="#f9fafb" stroke-width="2.2"/><text x="130.0" y="85.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="bold" fill="#f9fafb">9</text><line x1="122.8" y1="49.1" x2="127.6" y2="57.9" stroke="#f9fafb" stroke-width="1.2"/><line x1="133.9" y1="43.9" x2="137.6" y2="53.2" stroke="#f9fafb" stroke-width="1.2"/><line x1="145.6" y1="40.1" x2="148.1" y2="49.8" stroke="#f9fafb" stroke-width="1.2"/><line x1="157.7" y1="37.8" x2="159.0" y2="47.7" stroke="#f9fafb" stroke-width="1.2"/>
+  <!-- Kollsman Setting Window (Right) -->
+  <rect x="218" y="114" width="36" height="42" rx="3" fill="#000000" stroke="#d1d5db" stroke-width="1.5"/>
+  <text x="236" y="127" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" fill="#9ca3af">29.4</text>
+  <text x="236" y="139" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" font-weight="bold" fill="#fbbf24">29.48</text>
+  <text x="236" y="151" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" fill="#9ca3af">29.6</text>
+
+  <!-- Dial inner legends -->
+  <text x="170" y="88" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" fill="#9ca3af">100 FEET</text>
+  <text x="170" y="99" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" fill="#d1d5db">1000 FEET</text>
+  <text x="170" y="109" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" fill="#9ca3af">10000 FEET</text>
+
+  <!-- Hands: 100ft longest to 5 (down), 1000ft broad to ~5.4, 10000ft thin triangle to 0 (up) -->
+  <line x1="170" y1="135" x2="170" y2="54" stroke="#d1d5db" stroke-width="2"/>
+  <polygon points="170,48 164,62 176,62" fill="#f9fafb"/>
+  <!-- 1000ft broad pointer -->
+  <polygon points="170,135 162,155 166,188 174,188 178,155" transform="rotate(-12 170 135)" fill="#f9fafb"/>
+  <!-- 100ft long pointer pointing to 5 (180 deg) -->
+  <rect x="167.5" y="135" width="5" height="84" fill="#f9fafb"/>
+  <circle cx="170" cy="135" r="8" fill="#4b5563" stroke="#f9fafb" stroke-width="1.5"/>
+
+  <!-- Bilingual callouts -->
+  <line x1="58" y1="240" x2="36" y2="262" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="16" y="276" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#2563eb">拨正旋钮</text>
+  <line x1="254" y1="135" x2="305" y2="135" stroke="#d97706" stroke-width="1.5"/>
+  <text x="308" y="132" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#b45309">29.48 inHg</text>
+  <text x="308" y="147" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#b45309">气压窗</text>
+
+  <!-- Caption -->
+  <text x="190" y="302" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Fig. 6-2 Sensitive altimeter (setting 29.48)</text>
+  <text x="190" y="322" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#475569">图 6-2 灵敏高度表（当前气压拨正值 29.48）</text>
+</svg>

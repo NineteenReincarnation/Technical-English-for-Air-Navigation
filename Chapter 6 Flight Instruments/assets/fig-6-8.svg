@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" width="760" height="320">
+  <rect width="760" height="320" fill="#ffffff"/>
+  <circle cx="135" cy="118" r="88" fill="#1f2937" stroke="#111827" stroke-width="3"/>
+<circle cx="135" cy="118" r="82" fill="none" stroke="#9ca3af" stroke-width="1.5"/>
+<rect x="61" y="109" width="12" height="5" fill="#f9fafb"/>
+<rect x="197" y="109" width="12" height="5" fill="#f9fafb"/>
+<rect x="65" y="134" width="12" height="5" transform="rotate(-18 71 136)" fill="#f9fafb"/>
+<rect x="193" y="134" width="12" height="5" transform="rotate(18 199 136)" fill="#f9fafb"/>
+<g transform="translate(135,112) rotate(18)">
+  <line x1="-55" y1="0" x2="55" y2="0" stroke="#f9fafb" stroke-width="4" stroke-linecap="round"/>
+  <line x1="0" y1="-20" x2="0" y2="-4" stroke="#f9fafb" stroke-width="4" stroke-linecap="round"/>
+  <line x1="-14" y1="-13" x2="14" y2="-13" stroke="#f9fafb" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="0" cy="0" r="9" fill="#e5e7eb"/>
+</g>
+<text x="135" y="140" text-anchor="middle" font-family="Arial,sans-serif" font-size="8.5" fill="#d1d5db">TURN COORDINATOR</text>
+<path d="M91,146 Q135,154 179,146 L176,162 Q135,170 94,162 Z" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/>
+<line x1="126" y1="149" x2="126" y2="166" stroke="#111827" stroke-width="1.8"/>
+<line x1="144" y1="149" x2="144" y2="166" stroke="#111827" stroke-width="1.8"/>
+<circle cx="135" cy="158" r="6.5" fill="#111827"/>
+<text x="83" y="158" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#f9fafb">L</text>
+<text x="181" y="158" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#f9fafb">R</text>
+<text x="135" y="176" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" fill="#d1d5db">2 MIN</text>
+<text x="135" y="188" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#9ca3af">NO PITCH</text>
+<text x="135" y="196" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#9ca3af">INFORMATION</text>
+<text x="135" y="230" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#0f172a">Coordinated Turn</text>
+<text x="135" y="247" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#475569">协调转弯（小球居中）</text>
+  <circle cx="380" cy="118" r="88" fill="#1f2937" stroke="#111827" stroke-width="3"/>
+<circle cx="380" cy="118" r="82" fill="none" stroke="#9ca3af" stroke-width="1.5"/>
+<rect x="306" y="109" width="12" height="5" fill="#f9fafb"/>
+<rect x="442" y="109" width="12" height="5" fill="#f9fafb"/>
+<rect x="310" y="134" width="12" height="5" transform="rotate(-18 316 136)" fill="#f9fafb"/>
+<rect x="438" y="134" width="12" height="5" transform="rotate(18 444 136)" fill="#f9fafb"/>
+<g transform="translate(380,112) rotate(18)">
+  <line x1="-55" y1="0" x2="55" y2="0" stroke="#f9fafb" stroke-width="4" stroke-linecap="round"/>
+  <line x1="0" y1="-20" x2="0" y2="-4" stroke="#f9fafb" stroke-width="4" stroke-linecap="round"/>
+  <line x1="-14" y1="-13" x2="14" y2="-13" stroke="#f9fafb" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="0" cy="0" r="9" fill="#e5e7eb"/>
+</g>
+<text x="380" y="140" text-anchor="middle" font-family="Arial,sans-serif" font-size="8.5" fill="#d1d5db">TURN COORDINATOR</text>
+<path d="M336,146 Q380,154 424,146 L421,162 Q380,170 339,162 Z" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/>
+<line x1="371" y1="149" x2="371" y2="166" stroke="#111827" stroke-width="1.8"/>
+<line x1="389" y1="149" x2="389" y2="166" stroke="#111827" stroke-width="1.8"/>
+<circle cx="358" cy="158" r="6.5" fill="#111827"/>
+<text x="328" y="158" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#f9fafb">L</text>
+<text x="426" y="158" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#f9fafb">R</text>
+<text x="380" y="176" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" fill="#d1d5db">2 MIN</text>
+<text x="380" y="188" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#9ca3af">NO PITCH</text>
+<text x="380" y="196" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#9ca3af">INFORMATION</text>
+<text x="380" y="230" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#0f172a">Skid</text>
+<text x="380" y="247" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#475569">外侧滑（小球偏外侧 L）</text>
+  <circle cx="625" cy="118" r="88" fill="#1f2937" stroke="#111827" stroke-width="3"/>
+<circle cx="625" cy="118" r="82" fill="none" stroke="#9ca3af" stroke-width="1.5"/>
+<rect x="551" y="109" width="12" height="5" fill="#f9fafb"/>
+<rect x="687" y="109" width="12" height="5" fill="#f9fafb"/>
+<rect x="555" y="134" width="12" height="5" transform="rotate(-18 561 136)" fill="#f9fafb"/>
+<rect x="683" y="134" width="12" height="5" transform="rotate(18 689 136)" fill="#f9fafb"/>
+<g transform="translate(625,112) rotate(18)">
+  <line x1="-55" y1="0" x2="55" y2="0" stroke="#f9fafb" stroke-width="4" stroke-linecap="round"/>
+  <line x1="0" y1="-20" x2="0" y2="-4" stroke="#f9fafb" stroke-width="4" stroke-linecap="round"/>
+  <line x1="-14" y1="-13" x2="14" y2="-13" stroke="#f9fafb" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="0" cy="0" r="9" fill="#e5e7eb"/>
+</g>
+<text x="625" y="140" text-anchor="middle" font-family="Arial,sans-serif" font-size="8.5" fill="#d1d5db">TURN COORDINATOR</text>
+<path d="M581,146 Q625,154 669,146 L666,162 Q625,170 584,162 Z" fill="#e5e7eb" stroke="#9ca3af" stroke-width="1.5"/>
+<line x1="616" y1="149" x2="616" y2="166" stroke="#111827" stroke-width="1.8"/>
+<line x1="634" y1="149" x2="634" y2="166" stroke="#111827" stroke-width="1.8"/>
+<circle cx="647" cy="158" r="6.5" fill="#111827"/>
+<text x="573" y="158" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#f9fafb">L</text>
+<text x="671" y="158" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#f9fafb">R</text>
+<text x="625" y="176" text-anchor="middle" font-family="Arial,sans-serif" font-size="8" fill="#d1d5db">2 MIN</text>
+<text x="625" y="188" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#9ca3af">NO PITCH</text>
+<text x="625" y="196" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#9ca3af">INFORMATION</text>
+<text x="625" y="230" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#0f172a">Slip</text>
+<text x="625" y="247" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#475569">内侧滑（小球偏内侧 R）</text>
+  <text x="380" y="286" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Fig. 6-8 Turn coordinator indications</text>
+  <text x="380" y="306" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#475569">图 6-8 转弯协调仪的三种指示状态</text>
+</svg>
