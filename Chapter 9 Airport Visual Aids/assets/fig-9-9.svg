@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" width="640" height="280">
+  <rect width="640" height="280" fill="#ffffff"/>
+  <polygon points="95,60 125,60 140,175 80,175" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="62" cy="108" r="4" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="190" y1="185" x2="560" y2="185" stroke="#1e293b" stroke-width="2"/>
+  <text x="270" y="202" text-anchor="middle" font-family="Arial,Microsoft YaHei,sans-serif" font-size="11.5" font-weight="bold" fill="#0f172a">Threshold 跑道入口</text>
+  <line x1="240" y1="185" x2="555" y2="35" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="240" y1="185" x2="555" y2="85" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="240" y1="185" x2="555" y2="108" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="240" y1="185" x2="555" y2="130" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="240" y1="185" x2="555" y2="178" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="365" y="96" transform="rotate(-21 365 96)" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#0f172a">Above glide path 高于下滑道</text>
+  <text x="385" y="128" transform="rotate(-14 385 128)" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#15803d">On glide path 在下滑道上</text>
+  <text x="392" y="148" transform="rotate(-10 392 148)" font-family="Arial,sans-serif" font-size="10.5" font-weight="bold" fill="#b45309">Slightly below 略低</text>
+  <text x="368" y="168" transform="rotate(-5 368 168)" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#dc2626">Below glide path 低于下滑道</text>
+  <text x="515" y="30" font-family="Arial,Microsoft YaHei,sans-serif" font-size="11.5" font-weight="bold" fill="#0f172a">Pulsating white 脉冲白</text>
+  <text x="515" y="76" font-family="Arial,Microsoft YaHei,sans-serif" font-size="11.5" font-weight="bold" fill="#15803d">Steady white 稳定白</text>
+  <text x="515" y="116" font-family="Arial,Microsoft YaHei,sans-serif" font-size="11.5" font-weight="bold" fill="#b45309">Steady red 稳定红</text>
+  <text x="515" y="160" font-family="Arial,Microsoft YaHei,sans-serif" font-size="11.5" font-weight="bold" fill="#dc2626">Pulsating red 脉冲红</text>
+  <text x="320" y="240" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Fig. 9-9 Pulsating visual approach slope indicator</text>
+  <text x="320" y="260" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#475569">图 9-9 脉冲目视进近坡度指示灯</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440">
+  <rect width="760" height="440" fill="#ffffff"/>
+  <rect x="40" y="20" width="420" height="340" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <rect x="40" y="20" width="420" height="42" fill="#64748b"/>
+  <rect x="115" y="62" width="24" height="58" fill="#64748b"/>
+  <rect x="315" y="62" width="24" height="58" fill="#64748b"/>
+  <text x="250" y="47" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#ffffff">2</text>
+  <rect x="40" y="62" width="420" height="22" fill="#e2e8f0"/>
+  <line x1="40" y1="84" x2="460" y2="84" stroke="#334155" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <text x="65" y="78" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#0f172a">5</text>
+  <text x="160" y="78" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#0f172a">4</text>
+  <rect x="85" y="92" width="60" height="46" fill="#94a3b8" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="108" y="118" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#0f172a">3</text>
+  <rect x="148" y="92" width="52" height="32" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="174" y="112" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#0f172a">8   7</text>
+  <text x="139" y="138" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#0f172a">9</text>
+  <text x="139" y="156" font-family="Arial,sans-serif" font-size="12" font-weight="bold" fill="#0f172a">6</text>
+  <g stroke="#475569" stroke-width="2" fill="none">
+    <rect x="40" y="90" width="14" height="190"/>
+    <rect x="242" y="90" width="16" height="190"/>
+    <rect x="442" y="90" width="18" height="190"/>
+  </g>
+  <text x="58" y="210" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#0f172a">10</text>
+  <line x1="145" y1="125" x2="145" y2="280" stroke="#f59e0b" stroke-width="2.5"/>
+  <path d="M145,148 L151,165 L151,192 L212,226 L212,235 L151,214 L151,246 L172,262 L172,267 L145,258 L118,267 L118,262 L139,246 L139,214 L78,235 L78,226 L139,192 L139,165 Z" fill="#1e293b"/>
+  <text x="72" y="272" font-family="Arial,sans-serif" font-size="15" font-weight="bold" fill="#0f172a">1</text>
+  <line x1="348" y1="125" x2="348" y2="280" stroke="#f59e0b" stroke-width="2.5"/>
+  <line x1="40" y1="286" x2="460" y2="286" stroke="#1e293b" stroke-width="3"/>
+  <line x1="40" y1="292" x2="460" y2="292" stroke="#f59e0b" stroke-width="2.5"/>
+  <text x="290" y="310" font-family="Arial,sans-serif" font-size="14" font-weight="bold" fill="#0f172a">11</text>
+  <line x1="40" y1="336" x2="460" y2="336" stroke="#f59e0b" stroke-width="3"/>
+  <g>
+    <rect x="137" y="324" width="16" height="22" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+    <text x="145" y="339" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" font-weight="bold" fill="#0f172a">12</text>
+    <rect x="340" y="324" width="16" height="22" fill="#ffffff" stroke="#1e293b" stroke-width="1.5"/>
+    <text x="348" y="339" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" font-weight="bold" fill="#0f172a">S2</text>
+  </g>
+  <text x="245" y="353" font-family="Arial,sans-serif" font-size="14" font-weight="bold" fill="#0f172a">13</text>
+  <g font-family="Microsoft YaHei,Arial,sans-serif" font-size="11.5" fill="#0f172a">
+    <text x="478" y="35" font-weight="bold" font-size="13">图 9-3 编号对照表（1–13）</text>
+    <text x="478" y="58"><tspan font-weight="bold">1</tspan> Stand 停机位</text>
+    <text x="478" y="80"><tspan font-weight="bold">2</tspan> Pier 指廊</text>
+    <text x="478" y="102"><tspan font-weight="bold">3</tspan> Gate room 登机厅（候机室）</text>
+    <text x="478" y="124"><tspan font-weight="bold">4</tspan> Airside road 空侧车道</text>
+    <text x="478" y="146"><tspan font-weight="bold">5</tspan> Low bridge 低矮廊桥</text>
+    <text x="478" y="168"><tspan font-weight="bold">6</tspan> Jetty 登机桥</text>
+    <text x="478" y="190"><tspan font-weight="bold">7</tspan> Equipment parking area 设备停放区</text>
+    <text x="478" y="212"><tspan font-weight="bold">8</tspan> Tug area (No parking) 拖车区（禁停）</text>
+    <text x="478" y="234"><tspan font-weight="bold">9</tspan> No parking area 禁止停放区</text>
+    <text x="478" y="256"><tspan font-weight="bold">10</tspan> Interstand clearway 机位间净空道</text>
+    <text x="478" y="278"><tspan font-weight="bold">11</tspan> Boundary between apron and taxiway 坪道分界线</text>
+    <text x="478" y="300"><tspan font-weight="bold">12</tspan> Stand number and centreline 机位号与引导线</text>
+    <text x="478" y="322"><tspan font-weight="bold">13</tspan> Taxi-lane centreline 机坪滑行通道中线</text>
+  </g>
+  <text x="380" y="395" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Fig. 9-3 Typical stand layout and markings</text>
+  <text x="380" y="416" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#475569">图 9-3 典型停机位布局与标志</text>
+</svg>

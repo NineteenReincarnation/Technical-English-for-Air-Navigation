@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" width="640" height="270">
+  <rect width="640" height="270" fill="#ffffff"/>
+  <defs>
+    <marker id="arrG" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,1 L9,5 L0,9 z" fill="#16a34a"/>
+    </marker>
+  </defs>
+  <polygon points="95,60 125,60 140,175 80,175" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="62" cy="108" r="4" fill="#16a34a" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="200" y1="185" x2="555" y2="185" stroke="#1e293b" stroke-width="2"/>
+  <polygon points="240,185 480,45 480,105" fill="#fde047" fill-opacity="0.45"/>
+  <polygon points="240,185 480,105 480,122" fill="#4ade80" fill-opacity="0.55"/>
+  <polygon points="240,185 480,122 480,170" fill="#fca5a5" fill-opacity="0.45"/>
+  <line x1="240" y1="185" x2="545" y2="45" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="240" y1="185" x2="545" y2="105" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="240" y1="185" x2="545" y2="122" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="240" y1="185" x2="545" y2="170" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="370" y="95" transform="rotate(-24 370 95)" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#854d0e">Above glide path 高于下滑道</text>
+  <text x="392" y="132" transform="rotate(-14 392 132)" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#15803d">On glide path 在下滑道上</text>
+  <text x="372" y="158" transform="rotate(-7 372 158)" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#b91c1c">Below glide path 低于下滑道</text>
+  <text x="515" y="40" font-family="Arial,Microsoft YaHei,sans-serif" font-size="12" font-weight="bold" fill="#b45309">Amber 琥珀色</text>
+  <text x="515" y="98" font-family="Arial,Microsoft YaHei,sans-serif" font-size="12" font-weight="bold" fill="#15803d">Green 绿色</text>
+  <text x="515" y="148" font-family="Arial,Microsoft YaHei,sans-serif" font-size="12" font-weight="bold" fill="#dc2626">Red 红色</text>
+  <line x1="595" y1="108" x2="555" y2="112" stroke="#16a34a" stroke-width="3" marker-end="url(#arrG)"/>
+  <text x="320" y="232" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="bold" fill="#0f172a">Fig. 9-8 Tri-colour visual approach slope indicator</text>
+  <text x="320" y="252" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#475569">图 9-8 三色目视进近坡度指示灯</text>
+</svg>
