@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 395" width="680" height="395">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#111"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d32f2f"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1976d2"/>
+    </marker>
+  </defs>
+  <rect width="680" height="395" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <line x1="20" y1="66" x2="205" y2="66" stroke="#111" stroke-width="1.6"/>
+<line x1="84.8" y1="66" x2="205.0" y2="17.4" stroke="#1976d2" stroke-width="1.5" stroke-dasharray="4,3"/>
+<circle cx="84.8" cy="66" r="3" fill="#d32f2f"/>
+<polygon points="128.9,40.1 148.9,38.1 134.9,34.1" fill="#263238" transform="rotate(-22,138.9,38.1)"/>
+<text x="211" y="50" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#111">Sea level</text>
+<text x="211" y="64" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="10" fill="#1976d2">海平面</text>
+<line x1="20" y1="148" x2="205" y2="148" stroke="#111" stroke-width="1.6"/>
+<line x1="134.7" y1="148" x2="205.0" y2="133.1" stroke="#1976d2" stroke-width="1.5" stroke-dasharray="4,3"/>
+<circle cx="134.7" cy="148" r="3" fill="#d32f2f"/>
+<polygon points="156.3,137.3 176.3,135.3 162.3,131.3" fill="#263238" transform="rotate(-12,166.3,135.3)"/>
+<text x="211" y="132" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#111">Elevation: 8000 ft</text>
+<text x="211" y="146" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="10" fill="#1976d2">机场标高 8000 英尺</text>
+<text x="112.5" y="166" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="10" fill="#444">高度对起飞滑跑与爬升率的影响</text>
+<line x1="345" y1="66" x2="530" y2="66" stroke="#111" stroke-width="1.6"/>
+<line x1="411.6" y1="66" x2="530.0" y2="20.6" stroke="#1976d2" stroke-width="1.5" stroke-dasharray="4,3"/>
+<circle cx="411.6" cy="66" r="3" fill="#d32f2f"/>
+<polygon points="454.9,41.5 474.9,39.5 460.9,35.5" fill="#263238" transform="rotate(-21,464.9,39.5)"/>
+<text x="536" y="50" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#111">Dry air</text>
+<text x="536" y="64" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="10" fill="#1976d2">干空气</text>
+<line x1="345" y1="148" x2="530" y2="148" stroke="#111" stroke-width="1.6"/>
+<line x1="448.6" y1="148" x2="530.0" y2="127.7" stroke="#1976d2" stroke-width="1.5" stroke-dasharray="4,3"/>
+<circle cx="448.6" cy="148" r="3" fill="#d32f2f"/>
+<polygon points="475.2,134.9 495.2,132.9 481.2,128.9" fill="#263238" transform="rotate(-14,485.2,132.9)"/>
+<text x="536" y="132" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#111">Moist air</text>
+<text x="536" y="146" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="10" fill="#1976d2">湿空气</text>
+<text x="437.5" y="166" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="10" fill="#444">湿度对起飞滑跑与爬升率的影响</text>
+<line x1="20" y1="250" x2="205" y2="250" stroke="#111" stroke-width="1.6"/>
+<line x1="86.6" y1="250" x2="205.0" y2="204.6" stroke="#1976d2" stroke-width="1.5" stroke-dasharray="4,3"/>
+<circle cx="86.6" cy="250" r="3" fill="#d32f2f"/>
+<polygon points="129.9,225.5 149.9,223.5 135.9,219.5" fill="#263238" transform="rotate(-21,139.9,223.5)"/>
+<text x="211" y="234" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#111">Cold winter day</text>
+<text x="211" y="248" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="10" fill="#1976d2">寒冷冬日</text>
+<line x1="20" y1="332" x2="205" y2="332" stroke="#111" stroke-width="1.6"/>
+<line x1="127.3" y1="332" x2="205.0" y2="314.1" stroke="#1976d2" stroke-width="1.5" stroke-dasharray="4,3"/>
+<circle cx="127.3" cy="332" r="3" fill="#d32f2f"/>
+<polygon points="152.3,319.9 172.3,317.9 158.3,313.9" fill="#263238" transform="rotate(-13,162.3,317.9)"/>
+<text x="211" y="316" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#111">Hot summer day</text>
+<text x="211" y="330" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="10" fill="#1976d2">炎热夏日</text>
+<text x="112.5" y="350" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="10" fill="#444">温度对起飞滑跑与爬升率的影响</text>
+<line x1="345" y1="250" x2="530" y2="250" stroke="#111" stroke-width="1.6"/>
+<line x1="404.2" y1="250" x2="530.0" y2="196.6" stroke="#1976d2" stroke-width="1.5" stroke-dasharray="4,3"/>
+<circle cx="404.2" cy="250" r="3" fill="#d32f2f"/>
+<polygon points="450.8,222.0 470.8,220.0 456.8,216.0" fill="#263238" transform="rotate(-23,460.8,220.0)"/>
+<text x="536" y="234" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#111">Cold dry (sea level)</text>
+<text x="536" y="248" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="10" fill="#1976d2">海平面干冷天气</text>
+<line x1="345" y1="332" x2="530" y2="332" stroke="#111" stroke-width="1.6"/>
+<line x1="489.3" y1="332" x2="530.0" y2="326.3" stroke="#1976d2" stroke-width="1.5" stroke-dasharray="4,3"/>
+<circle cx="489.3" cy="332" r="3" fill="#d32f2f"/>
+<polygon points="497.6,325.4 517.6,323.4 503.6,319.4" fill="#263238" transform="rotate(-8,507.6,323.4)"/>
+<text x="536" y="316" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#111">Hot, humid (8000 ft)</text>
+<text x="536" y="330" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="10" fill="#1976d2">8000英尺炎热潮湿</text>
+<text x="437.5" y="350" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="10" fill="#444">高度/温度/湿度综合影响</text>
+  <text x="340.0" y="385" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#111">Fig. 2-17 Effect of altitude, temperature, and humidity on take-off &amp; climb（高度/温度/湿度对起飞与爬升的影响）</text>
+</svg>

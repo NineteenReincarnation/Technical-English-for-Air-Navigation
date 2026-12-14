@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 783" width="1200" height="783" font-family="Arial, Microsoft YaHei, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round"><title>Fig. 3-7   Effect of elevators   升降舵的作用</title><rect width="100%" height="100%" fill="#f9fcff"/>
+<path d="M703 100L703 742" stroke="#cedeea" stroke-width="2" fill="none" />
+<g transform="translate(350 374) scale(.84)"><path d="M-285 0Q-265 -30 -130 -29L-83 -72Q-5 -87 70 -35L176 -24 218 -140 254 -135 268 -13 300 0 10 45Q-233 64 -285 0Z" stroke="#19334d" stroke-width="4" fill="#fff" />
+<path d="M-120 -29L-74 -67H-28V-29Z M-18 -66Q18 -63 56 -29H-18Z" stroke="#19334d" stroke-width="3" fill="#2666ad" />
+<path d="M-270 -7L219 -7 249 1 -235 12Z" stroke="#19334d" stroke-width="3" fill="#2666ad" />
+<path d="M-78 6L-120 36H58L-6 6Z" stroke="#19334d" stroke-width="3" fill="#dceaf5" />
+<path d="M-192 40L-197 82" stroke="#19334d" stroke-width="6" fill="none" />
+<circle cx="-197" cy="82" r="16" fill="#19334d" stroke="#19334d" stroke-width="3"/><circle cx="-197" cy="82" r="6" fill="#fff" stroke="#19334d" stroke-width="3"/><path d="M-17 40L-22 82" stroke="#19334d" stroke-width="6" fill="none" />
+<circle cx="-22" cy="82" r="16" fill="#19334d" stroke="#19334d" stroke-width="3"/><circle cx="-22" cy="82" r="6" fill="#fff" stroke="#19334d" stroke-width="3"/><path d="M195 -9L296 -7 299 3 195 6Z" stroke="#19334d" stroke-width="3" fill="#087e83" />
+</g><g transform="translate(350 374) scale(-1 1)"><path d="M254 -121Q399 0 254 121" stroke="#2666ad" stroke-width="8" fill="none" />
+<path d="M271 -106L255.58116960263584 -120.23276652064385" stroke="#2666ad" stroke-width="7" fill="none" />
+<path d="M245 -130l24.960707780576822 8.342845263616702 -14.650850219034217 15.871754403953743Z" stroke="#2666ad" stroke-width="1" fill="#2666ad" />
+<path d="M271 106L255.58116960263584 120.23276652064385" stroke="#2666ad" stroke-width="7" fill="none" />
+<path d="M245 130l10.309857561542604 -24.214599667570447 14.650850219034217 15.871754403953743Z" stroke="#2666ad" stroke-width="1" fill="#2666ad" />
+</g><g transform="translate(350 374) scale(1 1)"><path d="M254 -121Q399 0 254 121" stroke="#2666ad" stroke-width="8" fill="none" />
+<path d="M271 -106L255.58116960263584 -120.23276652064385" stroke="#2666ad" stroke-width="7" fill="none" />
+<path d="M245 -130l24.960707780576822 8.342845263616702 -14.650850219034217 15.871754403953743Z" stroke="#2666ad" stroke-width="1" fill="#2666ad" />
+<path d="M271 106L255.58116960263584 120.23276652064385" stroke="#2666ad" stroke-width="7" fill="none" />
+<path d="M245 130l10.309857561542604 -24.214599667570447 14.650850219034217 15.871754403953743Z" stroke="#2666ad" stroke-width="1" fill="#2666ad" />
+</g><text x="350" y="645" fill="#19334d" font-size="23" font-weight="700">Section of the elevator moves the plane on its lateral axis</text>
+<text x="350" y="674" fill="#19334d" font-size="23" font-weight="700">升降舵偏转使飞机绕横轴转动。</text>
+<g transform="translate(975 161)"><path d="M0 -18Q-212 -32 -214 0T0 18Q-10 0 0 -18Z" stroke="#19334d" stroke-width="3" fill="#dceaf5" />
+<g transform="rotate(-21)"><path d="M9 -17L170 0 9 17Q-3 0 9 -17Z" stroke="#19334d" stroke-width="3" fill="#087e83" />
+</g></g><text x="950" y="255" fill="#19334d" font-size="23" font-weight="500">Raising elevator forces tail</text>
+<text x="950" y="284" fill="#19334d" font-size="23" font-weight="500">downward and the nose rises</text>
+<text x="950" y="313" fill="#19334d" font-size="23" font-weight="500">升降舵上偏，机尾下沉，机头抬起</text>
+<g transform="translate(975 380)"><path d="M0 -18Q-212 -32 -214 0T0 18Q-10 0 0 -18Z" stroke="#19334d" stroke-width="3" fill="#dceaf5" />
+<g transform="rotate(0)"><path d="M9 -17L170 0 9 17Q-3 0 9 -17Z" stroke="#19334d" stroke-width="3" fill="#087e83" />
+</g></g><text x="950" y="474" fill="#19334d" font-size="23" font-weight="500">Neutral lift  升力为零</text>
+<g transform="translate(975 599)"><path d="M0 -18Q-212 -32 -214 0T0 18Q-10 0 0 -18Z" stroke="#19334d" stroke-width="3" fill="#dceaf5" />
+<g transform="rotate(21)"><path d="M9 -17L170 0 9 17Q-3 0 9 -17Z" stroke="#19334d" stroke-width="3" fill="#087e83" />
+</g></g><text x="950" y="693" fill="#19334d" font-size="23" font-weight="500">Lowering elevator forces tail</text>
+<text x="950" y="722" fill="#19334d" font-size="23" font-weight="500">upwards and the nose drops</text>
+<text x="950" y="751" fill="#19334d" font-size="23" font-weight="500">升降舵下偏，机尾上升，机头下俯</text>
+<path d="M32 73L1168 73" stroke="#c3d6e4" stroke-width="2" fill="none" />
+<text x="600" y="48" fill="#19334d" font-size="30" font-weight="700">Fig. 3-7   Effect of elevators   升降舵的作用</text>
+</svg>

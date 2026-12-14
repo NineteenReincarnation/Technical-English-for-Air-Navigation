@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 755" width="1200" height="755" font-family="Arial, Microsoft YaHei, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round"><title>Fig. 3-10   Effect of sweepback   后掠角的作用</title><rect width="100%" height="100%" fill="#f9fcff"/>
+<g transform="translate(490 391) rotate(-22) scale(-1.08 1.08)"><path d="M-63 -282L-63 300" stroke="#19334d" stroke-width="3" fill="none" />
+<g transform="scale(1 -1)"><path d="M-65 19L98 260H126L65 25Z" stroke="#19334d" stroke-width="3" fill="#dceaf5" />
+<path d="M92 142L115 245H100L76 142Z" stroke="#19334d" stroke-width="2" fill="#99c3df" />
+<path d="M170 15L245 103H272L235 10Z" stroke="#19334d" stroke-width="3" fill="#dceaf5" />
+<g transform="translate(-15 91)"><path d="M-35 -10H4L26 -5V6L4 11H-35Z" stroke="#19334d" stroke-width="2" fill="#fff" />
+<path d="M-28 -9L-28 10" stroke="#19334d" stroke-width="3" fill="none" />
+</g><g transform="translate(33 160)"><path d="M-35 -10H4L26 -5V6L4 11H-35Z" stroke="#19334d" stroke-width="2" fill="#fff" />
+<path d="M-28 -9L-28 10" stroke="#19334d" stroke-width="3" fill="none" />
+</g></g><g transform="scale(1 1)"><path d="M-65 19L98 260H126L65 25Z" stroke="#19334d" stroke-width="3" fill="#dceaf5" />
+<path d="M92 142L115 245H100L76 142Z" stroke="#19334d" stroke-width="2" fill="#99c3df" />
+<path d="M170 15L245 103H272L235 10Z" stroke="#19334d" stroke-width="3" fill="#dceaf5" />
+<g transform="translate(-15 91)"><path d="M-35 -10H4L26 -5V6L4 11H-35Z" stroke="#19334d" stroke-width="2" fill="#fff" />
+<path d="M-28 -9L-28 10" stroke="#19334d" stroke-width="3" fill="none" />
+</g><g transform="translate(33 160)"><path d="M-35 -10H4L26 -5V6L4 11H-35Z" stroke="#19334d" stroke-width="2" fill="#fff" />
+<path d="M-28 -9L-28 10" stroke="#19334d" stroke-width="3" fill="none" />
+</g></g><path d="M-300 0Q-294 -29 -205 -29H126Q190 -27 300 0Q190 27 126 29H-205Q-294 29 -300 0Z" stroke="#19334d" stroke-width="3" fill="#fff" />
+<path d="M-265 -15Q-285 0 -265 15L-255 13Q-268 0 -255 -13Z" stroke="#19334d" stroke-width="2" fill="#19334d" />
+<path d="M171 -6L290 -2V2L171 6Z" stroke="#19334d" stroke-width="2" fill="#087e83" />
+<path d="M-214 -21L118 -21" stroke="#2666ad" stroke-width="3" fill="none" stroke-dasharray="9 8"/>
+<path d="M-214 21L118 21" stroke="#2666ad" stroke-width="3" fill="none" stroke-dasharray="9 8"/>
+<g transform="scale(1 -1)"><path d="M-63 222Q-1 250 70 218" stroke="#c45429" stroke-width="4" fill="none" />
+</g><g transform="scale(1 1)"><path d="M-63 222Q-1 250 70 218" stroke="#c45429" stroke-width="4" fill="none" />
+</g></g><text x="985" y="169" fill="#19334d" font-size="23" font-weight="500">Less frontal area and drag</text>
+<text x="985" y="198" fill="#19334d" font-size="23" font-weight="500">迎风面积和阻力较小</text>
+<path d="M599.04 158L511.64 158" stroke="#087e83" stroke-width="4" fill="none" />
+<path d="M502.03999999999996 158l16 -7.200000000000002 1.7634913907721887e-15 14.4Z" stroke="#087e83" stroke-width="1" fill="#087e83" />
+<path d="M610.38 186L522.98 186" stroke="#087e83" stroke-width="4" fill="none" />
+<path d="M513.38 186l16 -7.200000000000002 1.7634913907721887e-15 14.4Z" stroke="#087e83" stroke-width="1" fill="#087e83" />
+<path d="M621.72 214L534.32 214" stroke="#087e83" stroke-width="4" fill="none" />
+<path d="M524.72 214l16 -7.200000000000002 1.7634913907721887e-15 14.4Z" stroke="#087e83" stroke-width="1" fill="#087e83" />
+<path d="M633.06 242L545.66 242" stroke="#087e83" stroke-width="4" fill="none" />
+<path d="M536.06 242l16 -7.200000000000002 1.7634913907721887e-15 14.4Z" stroke="#087e83" stroke-width="1" fill="#087e83" />
+<text x="985" y="613" fill="#19334d" font-size="23" font-weight="500">Greater frontal area and drag</text>
+<text x="985" y="642" fill="#19334d" font-size="23" font-weight="500">迎风面积和阻力较大</text>
+<path d="M709.2 430L621.8000000000001 430" stroke="#087e83" stroke-width="4" fill="none" />
+<path d="M612.2 430l16 -7.200000000000002 1.7634913907721887e-15 14.4Z" stroke="#087e83" stroke-width="1" fill="#087e83" />
+<path d="M720.54 458L633.14 458" stroke="#087e83" stroke-width="4" fill="none" />
+<path d="M623.54 458l16 -7.200000000000002 1.7634913907721887e-15 14.4Z" stroke="#087e83" stroke-width="1" fill="#087e83" />
+<path d="M731.88 486L644.48 486" stroke="#087e83" stroke-width="4" fill="none" />
+<path d="M634.88 486l16 -7.200000000000002 1.7634913907721887e-15 14.4Z" stroke="#087e83" stroke-width="1" fill="#087e83" />
+<path d="M743.22 514L655.82 514" stroke="#087e83" stroke-width="4" fill="none" />
+<path d="M646.22 514l16 -7.200000000000002 1.7634913907721887e-15 14.4Z" stroke="#087e83" stroke-width="1" fill="#087e83" />
+<path d="M754.56 542L667.16 542" stroke="#087e83" stroke-width="4" fill="none" />
+<path d="M657.56 542l16 -7.200000000000002 1.7634913907721887e-15 14.4Z" stroke="#087e83" stroke-width="1" fill="#087e83" />
+<path d="M765.9 570L678.5 570" stroke="#087e83" stroke-width="4" fill="none" />
+<path d="M668.9 570l16 -7.200000000000002 1.7634913907721887e-15 14.4Z" stroke="#087e83" stroke-width="1" fill="#087e83" />
+<path d="M777.24 598L689.84 598" stroke="#087e83" stroke-width="4" fill="none" />
+<path d="M680.24 598l16 -7.200000000000002 1.7634913907721887e-15 14.4Z" stroke="#087e83" stroke-width="1" fill="#087e83" />
+<path d="M788.58 626L701.1800000000001 626" stroke="#087e83" stroke-width="4" fill="none" />
+<path d="M691.58 626l16 -7.200000000000002 1.7634913907721887e-15 14.4Z" stroke="#087e83" stroke-width="1" fill="#087e83" />
+<path d="M799.92 654L712.52 654" stroke="#087e83" stroke-width="4" fill="none" />
+<path d="M702.92 654l16 -7.200000000000002 1.7634913907721887e-15 14.4Z" stroke="#087e83" stroke-width="1" fill="#087e83" />
+<text x="184" y="112" fill="#c45429" font-size="23" font-weight="500">Sweepback  后掠角</text>
+<path d="M298 118L388.4658442583046 164.6036167391266" stroke="#c45429" stroke-width="3" fill="none" />
+<path d="M397 169l-17.52088034848068 -0.9266886285174278 6.594574891310072 -12.801233612543081Z" stroke="#c45429" stroke-width="1" fill="#c45429" />
+<text x="276" y="714" fill="#c45429" font-size="23" font-weight="500">Sweepback  后掠角</text>
+<path d="M399 704L507 722 511 704L572.9615504596676 646.528416964946" stroke="#c45429" stroke-width="3" fill="none" />
+<path d="M580 640l-6.834436510177835 16.159532096825956 -9.79262544741899 -10.557674310498598Z" stroke="#c45429" stroke-width="1" fill="#c45429" />
+<text x="155" y="292" fill="#2666ad" font-size="22" font-weight="500">Sweepback tends</text>
+<text x="155" y="320" fill="#2666ad" font-size="22" font-weight="500">to correct yaw</text>
+<text x="155" y="348" fill="#2666ad" font-size="22" font-weight="500">后掠有助于纠正偏航</text>
+<path d="M798 275L1090.4 275" stroke="#2666ad" stroke-width="5" fill="none" />
+<path d="M1100 275l-16 7.2 0 -14.4Z" stroke="#2666ad" stroke-width="1" fill="#2666ad" />
+<path d="M441 125L1110 125" stroke="#19334d" stroke-width="2" fill="none" />
+<path d="M684 683L1110 683" stroke="#19334d" stroke-width="2" fill="none" />
+<path d="M32 73L1168 73" stroke="#c3d6e4" stroke-width="2" fill="none" />
+<text x="600" y="48" fill="#19334d" font-size="30" font-weight="700">Fig. 3-10   Effect of sweepback   后掠角的作用</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 468" width="1200" height="468" font-family="Arial, Microsoft YaHei, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round"><title>Fig. 3-1   Types of stability   稳定性的类型</title><rect width="100%" height="100%" fill="#f9fcff"/>
+<text x="200" y="119" fill="#087e83" font-size="24" font-weight="700">A   Positive static stability</text>
+<text x="200" y="149" fill="#087e83" font-size="24" font-weight="700">正静稳定性</text>
+<text x="200" y="202" fill="#19334d" font-size="21" font-weight="500">Tendency to return to equilibrium</text>
+<text x="200" y="229" fill="#19334d" font-size="21" font-weight="500">趋于回到平衡位置</text>
+<g transform="translate(200 0)"><path d="M-155 316Q0 452 155 316" stroke="#19334d" stroke-width="12" fill="none" />
+<circle cx="-118" cy="312" r="20" fill="#fff" stroke="#087e83" stroke-width="3"/><path d="M-118 312L-70.14078371844884 341.9120101759695" stroke="#087e83" stroke-width="4" fill="none" />
+<path d="M-62 347l-17.383965232104305 -2.3743952512142465 7.631984736045792 -12.211175577673268Z" stroke="#087e83" stroke-width="1" fill="#087e83" />
+<circle cx="0" cy="357" r="20" fill="#dceaf5" stroke="#087e83" stroke-width="3"/><circle cx="118" cy="312" r="20" fill="#fff" stroke="#087e83" stroke-width="3"/><path d="M118 312L70.14078371844884 341.9120101759695" stroke="#087e83" stroke-width="4" fill="none" />
+<path d="M62 347l9.75198049605851 -14.585570828887516 7.631984736045794 12.211175577673266Z" stroke="#087e83" stroke-width="1" fill="#087e83" />
+<path d="M0 393L0 411" stroke="#19334d" stroke-width="2" fill="none" />
+<text x="0" y="440" fill="#19334d" font-size="21" font-weight="500">Equilibrium  平衡位置</text>
+</g><path d="M400 96L400 440" stroke="#d3e1ed" stroke-width="2" fill="none" />
+<text x="600" y="119" fill="#2666ad" font-size="24" font-weight="700">B   Neutral static stability</text>
+<text x="600" y="149" fill="#2666ad" font-size="24" font-weight="700">中性静稳定性</text>
+<text x="600" y="202" fill="#19334d" font-size="21" font-weight="500">Equilibrium encountered at any</text>
+<text x="600" y="229" fill="#19334d" font-size="21" font-weight="500">point of displacement</text>
+<text x="600" y="256" fill="#19334d" font-size="21" font-weight="500">移至任一点均可平衡</text>
+<g transform="translate(600 0)"><path d="M-155 374H155" stroke="#19334d" stroke-width="12" fill="none" />
+<circle cx="-118" cy="347" r="20" fill="#fff" stroke="#2666ad" stroke-width="3"/><circle cx="0" cy="347" r="20" fill="#dceaf5" stroke="#2666ad" stroke-width="3"/><circle cx="118" cy="347" r="20" fill="#fff" stroke="#2666ad" stroke-width="3"/></g><path d="M800 96L800 440" stroke="#d3e1ed" stroke-width="2" fill="none" />
+<text x="1000" y="119" fill="#c45429" font-size="24" font-weight="700">C   Negative static stability</text>
+<text x="1000" y="149" fill="#c45429" font-size="24" font-weight="700">负静稳定性</text>
+<text x="1000" y="202" fill="#19334d" font-size="21" font-weight="500">Tendency to continue</text>
+<text x="1000" y="229" fill="#19334d" font-size="21" font-weight="500">in displacement direction</text>
+<text x="1000" y="256" fill="#19334d" font-size="21" font-weight="500">趋于沿位移方向继续运动</text>
+<g transform="translate(1000 0)"><path d="M-155 391Q0 255 155 391" stroke="#19334d" stroke-width="12" fill="none" />
+<circle cx="-118" cy="335" r="20" fill="#fff" stroke="#c45429" stroke-width="3"/><path d="M-118 335L-162.98913974638336 364.70980926647957" stroke="#c45429" stroke-width="4" fill="none" />
+<path d="M-171 370l9.383790705887408 -14.825129746079833 7.935286100280623 12.016290380424948Z" stroke="#c45429" stroke-width="1" fill="#c45429" />
+<circle cx="0" cy="296" r="20" fill="#dceaf5" stroke="#c45429" stroke-width="3"/><circle cx="118" cy="335" r="20" fill="#fff" stroke="#c45429" stroke-width="3"/><path d="M118 335L162.98913974638336 364.70980926647957" stroke="#c45429" stroke-width="4" fill="none" />
+<path d="M171 370l-17.31907680616803 -2.8088393656548876 7.935286100280625 -12.016290380424946Z" stroke="#c45429" stroke-width="1" fill="#c45429" />
+<path d="M0 332L0 411" stroke="#19334d" stroke-width="2" fill="none" />
+<text x="0" y="440" fill="#19334d" font-size="21" font-weight="500">Equilibrium  平衡位置</text>
+</g><path d="M32 73L1168 73" stroke="#c3d6e4" stroke-width="2" fill="none" />
+<text x="600" y="48" fill="#19334d" font-size="30" font-weight="700">Fig. 3-1   Types of stability   稳定性的类型</text>
+</svg>

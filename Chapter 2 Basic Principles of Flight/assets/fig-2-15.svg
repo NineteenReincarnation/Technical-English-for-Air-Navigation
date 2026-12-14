@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 290" width="480" height="290">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#111"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d32f2f"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1976d2"/>
+    </marker>
+  </defs>
+  <rect width="480" height="290" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  
+  <line x1="70" y1="225" x2="70" y2="25" stroke="#111" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="70" y1="225" x2="430" y2="225" stroke="#111" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="24" y="128" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#111" transform="rotate(-90, 24, 128)">Drag or thrust required 阻力/所需推力</text>
+  <text x="250" y="248" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#111">Airspeed 空速</text>
+  <path d="M 112,68 Q 160,158 390,210" fill="none" stroke="#1976d2" stroke-width="2"/>
+  <text x="148" y="190" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="10.5" fill="#1976d2">Induced drag 诱导阻力</text>
+  <path d="M 80,221 Q 250,202 395,75" fill="none" stroke="#2e7d32" stroke-width="2"/>
+  <text x="335" y="166" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="10.5" fill="#2e7d32">Parasite drag 寄生阻力</text>
+  <path d="M 112,60 Q 155,155 225,153 Q 305,150 388,40" fill="none" stroke="#d32f2f" stroke-width="2.5"/>
+  <text x="338" y="56" text-anchor="end" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#d32f2f">Total drag 总阻力</text>
+  <line x1="112" y1="60" x2="112" y2="108" stroke="#555" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <text x="112" y="48" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="11" font-weight="bold" fill="#111">Stall 失速</text>
+  <line x1="218" y1="115" x2="218" y2="150" stroke="#111" stroke-width="1.2" marker-end="url(#arr)"/>
+  <line x1="218" y1="154" x2="218" y2="182" stroke="#111" stroke-width="1.2" marker-end="url(#arr)"/>
+  <text x="218" y="80" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="10.5" fill="#111">Minimum drag or (L/D) max.</text>
+  <text x="218" y="95" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#d32f2f">最小阻力 / 最大升阻比</text>
+  <text x="275" y="26" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="10" fill="#555">Valid for a given altitude, weight, and configuration</text>
+  <text x="275" y="39" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="10" fill="#555">（适用于给定高度、重量与构型）</text>
+
+  <text x="240.0" y="280" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#111">Fig. 2-15 Typical airplane drag curves（典型飞机阻力曲线）</text>
+</svg>

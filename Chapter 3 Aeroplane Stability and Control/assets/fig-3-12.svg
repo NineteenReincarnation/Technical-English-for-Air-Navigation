@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 541" width="1200" height="541" font-family="Arial, Microsoft YaHei, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round"><title>Fig. 3-12   Effect of ailerons   副翼的作用</title><rect width="100%" height="100%" fill="#f9fcff"/>
+<g transform="translate(600 363) rotate(7)"><g transform="scale(-1 1)"><path d="M16 -8L524 -66Q540 -61 500 -55L30 23Z" stroke="#19334d" stroke-width="3" fill="#dceaf5" />
+<path d="M0 -45L186 -59 174 -52 0 -30Z" stroke="#19334d" stroke-width="3" fill="#2666ad" />
+<path d="M178 -9L178 31" stroke="#19334d" stroke-width="11" fill="none" />
+<circle cx="178" cy="30" r="34" fill="#19334d" stroke="#19334d" stroke-width="3"/><circle cx="178" cy="30" r="23" fill="#dceaf5" stroke="#19334d" stroke-width="3"/><circle cx="178" cy="30" r="7" fill="#fff" stroke="#19334d" stroke-width="3"/><path d="M298 -19L466 -48V-22L298 6Z" stroke="#19334d" stroke-width="3" fill="#087e83" />
+</g><g transform="scale(1 1)"><path d="M16 -8L524 -66Q540 -61 500 -55L30 23Z" stroke="#19334d" stroke-width="3" fill="#dceaf5" />
+<path d="M0 -45L186 -59 174 -52 0 -30Z" stroke="#19334d" stroke-width="3" fill="#2666ad" />
+<path d="M178 -9L178 31" stroke="#19334d" stroke-width="11" fill="none" />
+<circle cx="178" cy="30" r="34" fill="#19334d" stroke="#19334d" stroke-width="3"/><circle cx="178" cy="30" r="23" fill="#dceaf5" stroke="#19334d" stroke-width="3"/><circle cx="178" cy="30" r="7" fill="#fff" stroke="#19334d" stroke-width="3"/><path d="M298 -43L466 -62V-86L298 -68Z" stroke="#19334d" stroke-width="3" fill="#087e83" />
+</g><path d="M-11 -63Q0 -276 11 -63Z" stroke="#19334d" stroke-width="3" fill="#2666ad" />
+<path d="M0 -111C-62 -94 -84 42 0 46C84 42 62 -94 0 -111Z" stroke="#19334d" stroke-width="3" fill="#fff" />
+<circle cx="0" cy="-14" r="12" fill="#2666ad" stroke="#19334d" stroke-width="3"/></g><path d="M229 275L251.81576665220487 139.0180307528589" stroke="#087e83" stroke-width="6" fill="none" />
+<path d="M254 126l6.123134151652304 23.334892932277814 -19.52704612928833 -3.2763500216926746Z" stroke="#087e83" stroke-width="1" fill="#087e83" />
+<path d="M981 330L981 241.2" stroke="#2666ad" stroke-width="6" fill="none" />
+<path d="M981 228l9.899999999999999 22 -19.8 -1.2124003311558797e-15Z" stroke="#2666ad" stroke-width="1" fill="#2666ad" />
+<text x="249" y="110" fill="#087e83" font-size="25" font-weight="700">Greater lift  升力较大</text>
+<text x="979" y="206" fill="#2666ad" font-size="25" font-weight="700">Less lift  升力较小</text>
+<text x="600" y="503" fill="#19334d" font-size="25" font-weight="500">Viewing from behind   从后方观察</text>
+<path d="M32 73L1168 73" stroke="#c3d6e4" stroke-width="2" fill="none" />
+<text x="600" y="48" fill="#19334d" font-size="30" font-weight="700">Fig. 3-12   Effect of ailerons   副翼的作用</text>
+</svg>

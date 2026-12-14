@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 208" width="560" height="208">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#111"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d32f2f"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1976d2"/>
+    </marker>
+  </defs>
+  <rect width="560" height="208" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  
+  <path d="M 157.1,84.6 L 165.3,76.5 L 172.7,73.8 L 179.8,72.0 L 186.9,70.7 L 193.9,69.9 L 200.8,69.4 L 207.7,69.1 L 214.6,69.1 L 221.4,69.3 L 228.2,69.6 L 235.0,70.1 L 241.7,70.8 L 248.4,71.6 L 255.1,72.6 L 261.8,73.6 L 268.4,74.8 L 275.1,76.1 L 281.7,77.5 L 288.3,79.0 L 294.8,80.7 L 301.4,82.4 L 307.9,84.2 L 314.4,86.1 L 320.9,88.1 L 327.4,90.1 L 333.9,92.3 L 340.4,94.5 L 346.8,96.9 L 353.2,99.3 L 359.6,101.7 L 366.0,104.3 L 372.4,107.0 L 378.8,109.7 L 385.2,112.5 L 391.5,115.4 L 397.8,118.3 L 404.2,121.4 L 410.5,124.5 L 416.7,127.7 L 423.0,131.0 L 422.9,131.8 L 416.2,130.7 L 409.6,129.6 L 402.9,128.4 L 396.3,127.4 L 389.6,126.3 L 382.9,125.3 L 376.2,124.3 L 369.5,123.3 L 362.9,122.4 L 356.2,121.5 L 349.5,120.6 L 342.8,119.7 L 336.1,118.9 L 329.4,118.1 L 322.6,117.3 L 315.9,116.5 L 309.2,115.8 L 302.5,115.1 L 295.7,114.4 L 289.0,113.7 L 282.3,113.0 L 275.5,112.3 L 268.8,111.7 L 262.1,111.0 L 255.3,110.3 L 248.6,109.7 L 241.9,109.0 L 235.1,108.2 L 228.4,107.5 L 221.7,106.7 L 215.0,105.8 L 208.3,104.9 L 201.6,103.9 L 195.0,102.7 L 188.3,101.4 L 181.8,99.9 L 175.2,98.2 L 168.8,95.9 L 162.4,92.8 L 157.1,84.6 Z" fill="#e3eaf2" stroke="#111" stroke-width="1.8"/>
+  <line x1="157" y1="84" x2="423" y2="131" stroke="#111" stroke-width="1.5"/>
+  <text x="290" y="99" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#111" transform="rotate(10, 290, 99)">Chord line 翼弦线</text>
+  <line x1="125" y1="131" x2="427" y2="131" stroke="#111" stroke-width="1.4"/>
+  <line x1="157" y1="54" x2="157" y2="139" stroke="#555" stroke-width="1" stroke-dasharray="4,3"/>
+  <path d="M 190,131 A 230,230 0 0,0 193,90" fill="none" stroke="#d32f2f" stroke-width="1.8"/>
+  <text x="132" y="102" text-anchor="end" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#d32f2f">Angle of incidence</text>
+  <text x="132" y="118" text-anchor="end" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#d32f2f">安装角</text>
+  <text x="157" y="40" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="11.5" fill="#111">Leading edge 前缘</text>
+  <text x="428" y="115" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="11.5" fill="#111">Trailing edge 后缘</text>
+  <text x="276" y="156" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="11.5" fill="#111">Line parallel to longitudinal axis 平行于纵轴的直线</text>
+
+  <text x="280.0" y="198" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#111">Fig. 2-3 Cross sectional view of an airfoil（翼型横截面视图）</text>
+</svg>

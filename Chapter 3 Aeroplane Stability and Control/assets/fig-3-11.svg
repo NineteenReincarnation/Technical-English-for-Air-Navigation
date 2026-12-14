@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 920" width="1200" height="920" font-family="Arial, Microsoft YaHei, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round"><title>Fig. 3-11   Keel effect   龙骨效应</title><rect width="100%" height="100%" fill="#f9fcff"/>
+<path d="M240 114L240 565" stroke="#91a7ba" stroke-width="2" fill="none" stroke-dasharray="9 8"/>
+<path d="M490 114L490 565" stroke="#91a7ba" stroke-width="2" fill="none" stroke-dasharray="9 8"/>
+<path d="M960 114L960 565" stroke="#91a7ba" stroke-width="2" fill="none" stroke-dasharray="9 8"/>
+<g transform="translate(600 232) scale(1.2)"><path d="M160 -25 Q195 -30 251 -107 L282 -107 256 -19" stroke="#19334d" stroke-width="3" fill="#dceaf5" />
+<path d="M225 -24L266 -97H245" stroke="#19334d" stroke-width="3" fill="none" />
+<path d="M-300 0Q-294 -12 -270 -15Q-249 -32 -205 -32H174L287 -19Q312 -9 281 -5L140 26H-216Q-298 19 -300 0Z" stroke="#19334d" stroke-width="3" fill="#fff" />
+<path d="M-292 -3H202L269 -20 251 0 180 7H-285Z" stroke="#2666ad" stroke-width="1" fill="#2666ad" />
+<path d="M-268 -15L-248 -23H-226L-234 -14Z" stroke="#19334d" stroke-width="2" fill="#19334d" />
+<circle cx="-208" cy="-16" r="2" fill="#19334d" stroke="#19334d" stroke-width="3"/><circle cx="-194" cy="-16" r="2" fill="#19334d" stroke="#19334d" stroke-width="3"/><circle cx="-180" cy="-16" r="2" fill="#19334d" stroke="#19334d" stroke-width="3"/><circle cx="-166" cy="-16" r="2" fill="#19334d" stroke="#19334d" stroke-width="3"/><circle cx="-152" cy="-16" r="2" fill="#19334d" stroke="#19334d" stroke-width="3"/><circle cx="-138" cy="-16" r="2" fill="#19334d" stroke="#19334d" stroke-width="3"/><circle cx="-124" cy="-16" r="2" fill="#19334d" stroke="#19334d" stroke-width="3"/><circle cx="-110" cy="-16" r="2" fill="#19334d" stroke="#19334d" stroke-width="3"/><circle cx="-96" cy="-16" r="2" fill="#19334d" stroke="#19334d" stroke-width="3"/><circle cx="-82" cy="-16" r="2" fill="#19334d" stroke="#19334d" stroke-width="3"/><circle cx="-68" cy="-16" r="2" fill="#19334d" stroke="#19334d" stroke-width="3"/><circle cx="-54" cy="-16" r="2" fill="#19334d" stroke="#19334d" stroke-width="3"/><circle cx="-40" cy="-16" r="2" fill="#19334d" stroke="#19334d" stroke-width="3"/><circle cx="-26" cy="-16" r="2" fill="#19334d" stroke="#19334d" stroke-width="3"/><circle cx="-12" cy="-16" r="2" fill="#19334d" stroke="#19334d" stroke-width="3"/><circle cx="2" cy="-16" r="2" fill="#19334d" stroke="#19334d" stroke-width="3"/><circle cx="16" cy="-16" r="2" fill="#19334d" stroke="#19334d" stroke-width="3"/><circle cx="30" cy="-16" r="2" fill="#19334d" stroke="#19334d" stroke-width="3"/><circle cx="44" cy="-16" r="2" fill="#19334d" stroke="#19334d" stroke-width="3"/><circle cx="58" cy="-16" r="2" fill="#19334d" stroke="#19334d" stroke-width="3"/><circle cx="72" cy="-16" r="2" fill="#19334d" stroke="#19334d" stroke-width="3"/><circle cx="86" cy="-16" r="2" fill="#19334d" stroke="#19334d" stroke-width="3"/><circle cx="100" cy="-16" r="2" fill="#19334d" stroke="#19334d" stroke-width="3"/><circle cx="114" cy="-16" r="2" fill="#19334d" stroke="#19334d" stroke-width="3"/><circle cx="128" cy="-16" r="2" fill="#19334d" stroke="#19334d" stroke-width="3"/><circle cx="142" cy="-16" r="2" fill="#19334d" stroke="#19334d" stroke-width="3"/><circle cx="156" cy="-16" r="2" fill="#19334d" stroke="#19334d" stroke-width="3"/><path d="M-60 6L127 -11 49 14H-60Z" stroke="#19334d" stroke-width="2" fill="#dceaf5" />
+<path d="M-88 12Q-98 25 -87 39L-34 35 0 27 -43 14Z" stroke="#19334d" stroke-width="3" fill="#dceaf5" />
+<path d="M-78 14L-78 37" stroke="#19334d" stroke-width="3" fill="none" />
+<path d="M206 -9L301 -35 275 -13 226 -4Z" stroke="#19334d" stroke-width="2" fill="#087e83" />
+</g><circle cx="490" cy="232" r="10" fill="#c45429" stroke="#19334d" stroke-width="3"/><text x="362" y="323" fill="#19334d" font-size="22" font-weight="500">Area forward of CG</text>
+<text x="362" y="351" fill="#19334d" font-size="22" font-weight="500">重心前方区域</text>
+<text x="799" y="323" fill="#19334d" font-size="22" font-weight="500">Area aft of CG</text>
+<text x="799" y="351" fill="#19334d" font-size="22" font-weight="500">重心后方区域</text>
+<g transform="translate(594 593) rotate(16) scale(1.2 1.02)"><g transform="scale(1 -1)"><path d="M-65 19L98 260H126L65 25Z" stroke="#19334d" stroke-width="3" fill="#dceaf5" />
+<path d="M92 142L115 245H100L76 142Z" stroke="#19334d" stroke-width="2" fill="#99c3df" />
+<path d="M170 15L245 103H272L235 10Z" stroke="#19334d" stroke-width="3" fill="#dceaf5" />
+<g transform="translate(-15 91)"><path d="M-35 -10H4L26 -5V6L4 11H-35Z" stroke="#19334d" stroke-width="2" fill="#fff" />
+<path d="M-28 -9L-28 10" stroke="#19334d" stroke-width="3" fill="none" />
+</g><g transform="translate(33 160)"><path d="M-35 -10H4L26 -5V6L4 11H-35Z" stroke="#19334d" stroke-width="2" fill="#fff" />
+<path d="M-28 -9L-28 10" stroke="#19334d" stroke-width="3" fill="none" />
+</g></g><g transform="scale(1 1)"><path d="M-65 19L98 260H126L65 25Z" stroke="#19334d" stroke-width="3" fill="#dceaf5" />
+<path d="M92 142L115 245H100L76 142Z" stroke="#19334d" stroke-width="2" fill="#99c3df" />
+<path d="M170 15L245 103H272L235 10Z" stroke="#19334d" stroke-width="3" fill="#dceaf5" />
+<g transform="translate(-15 91)"><path d="M-35 -10H4L26 -5V6L4 11H-35Z" stroke="#19334d" stroke-width="2" fill="#fff" />
+<path d="M-28 -9L-28 10" stroke="#19334d" stroke-width="3" fill="none" />
+</g><g transform="translate(33 160)"><path d="M-35 -10H4L26 -5V6L4 11H-35Z" stroke="#19334d" stroke-width="2" fill="#fff" />
+<path d="M-28 -9L-28 10" stroke="#19334d" stroke-width="3" fill="none" />
+</g></g><path d="M-300 0Q-294 -29 -205 -29H126Q190 -27 300 0Q190 27 126 29H-205Q-294 29 -300 0Z" stroke="#19334d" stroke-width="3" fill="#fff" />
+<path d="M-265 -15Q-285 0 -265 15L-255 13Q-268 0 -255 -13Z" stroke="#19334d" stroke-width="2" fill="#19334d" />
+<path d="M171 -6L290 -2V2L171 6Z" stroke="#19334d" stroke-width="2" fill="#087e83" />
+<path d="M-214 -21L118 -21" stroke="#2666ad" stroke-width="3" fill="none" stroke-dasharray="9 8"/>
+<path d="M-214 21L118 21" stroke="#2666ad" stroke-width="3" fill="none" stroke-dasharray="9 8"/>
+</g><circle cx="490" cy="563" r="10" fill="#c45429" stroke="#19334d" stroke-width="3"/><path d="M121 521L188.4 521" stroke="#087e83" stroke-width="5" fill="none" />
+<path d="M198 521l-16 7.2 0 -14.4Z" stroke="#087e83" stroke-width="1" fill="#087e83" />
+<path d="M210 548L277.4 548" stroke="#087e83" stroke-width="5" fill="none" />
+<path d="M287 548l-16 7.2 0 -14.4Z" stroke="#087e83" stroke-width="1" fill="#087e83" />
+<path d="M299 575L366.4 575" stroke="#087e83" stroke-width="5" fill="none" />
+<path d="M376 575l-16 7.2 0 -14.4Z" stroke="#087e83" stroke-width="1" fill="#087e83" />
+<path d="M388 602L455.4 602" stroke="#087e83" stroke-width="5" fill="none" />
+<path d="M465 602l-16 7.2 0 -14.4Z" stroke="#087e83" stroke-width="1" fill="#087e83" />
+<path d="M477 629L544.4 629" stroke="#087e83" stroke-width="5" fill="none" />
+<path d="M554 629l-16 7.2 0 -14.4Z" stroke="#087e83" stroke-width="1" fill="#087e83" />
+<path d="M566 656L633.4 656" stroke="#087e83" stroke-width="5" fill="none" />
+<path d="M643 656l-16 7.2 0 -14.4Z" stroke="#087e83" stroke-width="1" fill="#087e83" />
+<path d="M655 683L722.4 683" stroke="#087e83" stroke-width="5" fill="none" />
+<path d="M732 683l-16 7.2 0 -14.4Z" stroke="#087e83" stroke-width="1" fill="#087e83" />
+<path d="M744 710L811.4 710" stroke="#087e83" stroke-width="5" fill="none" />
+<path d="M821 710l-16 7.2 0 -14.4Z" stroke="#087e83" stroke-width="1" fill="#087e83" />
+<path d="M833 737L900.4 737" stroke="#087e83" stroke-width="5" fill="none" />
+<path d="M910 737l-16 7.2 0 -14.4Z" stroke="#087e83" stroke-width="1" fill="#087e83" />
+<text x="205" y="676" fill="#087e83" font-size="25" font-weight="700">Relative wind</text>
+<text x="205" y="707" fill="#087e83" font-size="25" font-weight="700">相对风</text>
+<path d="M32 73L1168 73" stroke="#c3d6e4" stroke-width="2" fill="none" />
+<text x="600" y="48" fill="#19334d" font-size="30" font-weight="700">Fig. 3-11   Keel effect   龙骨效应</text>
+</svg>

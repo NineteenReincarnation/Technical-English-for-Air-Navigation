@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 226" width="550" height="226">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#111"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d32f2f"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1976d2"/>
+    </marker>
+  </defs>
+  <rect width="550" height="226" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  
+  <line x1="20" y1="145" x2="255" y2="145" stroke="#111" stroke-width="1.8"/>
+  <path d="M 60,90 L 100,79 L 135,79 L 215,110 L 227,90 L 235,90 L 231,117 L 100,107 L 60,103 Z" fill="#e3eaf2" stroke="#111" stroke-width="1.5"/>
+  <line x1="57" y1="75" x2="57" y2="119" stroke="#111" stroke-width="2.2"/>
+  <line x1="93" y1="107" x2="85" y2="135" stroke="#111" stroke-width="2.2"/>
+  <circle cx="85" cy="135" r="10" fill="#333" stroke="#111" stroke-width="1.2"/>
+  <line x1="221" y1="117" x2="225" y2="140" stroke="#111" stroke-width="1.5"/>
+  <circle cx="225" cy="140" r="5" fill="#333" stroke="#111" stroke-width="1"/>
+  <text x="137" y="167" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#111">Conventional landing gear</text>
+  <text x="137" y="182" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="11" fill="#1976d2">后三点式（常规）起落架</text>
+
+  <line x1="295" y1="145" x2="530" y2="145" stroke="#111" stroke-width="1.8"/>
+  <path d="M 335,103 L 370,93 L 388,80 L 425,80 L 440,93 L 495,99 L 505,73 L 514,73 L 508,107 L 370,113 L 335,111 Z" fill="#e3eaf2" stroke="#111" stroke-width="1.5"/>
+  <line x1="332" y1="85" x2="332" y2="127" stroke="#111" stroke-width="2.2"/>
+  <line x1="362" y1="112" x2="360" y2="136" stroke="#111" stroke-width="2.0"/>
+  <circle cx="360" cy="136" r="9" fill="#333" stroke="#111" stroke-width="1.2"/>
+  <line x1="420" y1="110" x2="424" y2="135" stroke="#111" stroke-width="2.2"/>
+  <circle cx="424" cy="135" r="10" fill="#333" stroke="#111" stroke-width="1.2"/>
+  <text x="412" y="167" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#111">Tricycle landing gear</text>
+  <text x="412" y="182" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="11" fill="#1976d2">前三点式起落架</text>
+
+  <text x="275.0" y="216" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#111">Fig. 2-19 Two basic types of landing gear（两种基本类型的起落架）</text>
+</svg>

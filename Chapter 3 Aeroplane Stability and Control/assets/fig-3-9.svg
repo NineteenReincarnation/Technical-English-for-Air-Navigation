@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 451" width="1200" height="451" font-family="Arial, Microsoft YaHei, sans-serif" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round"><title>Fig. 3-9   Effect of dihedral   上反角的作用</title><rect width="100%" height="100%" fill="#f9fcff"/>
+<path d="M65 341L1135 341" stroke="#19334d" stroke-width="3" fill="none" stroke-dasharray="9 8"/>
+<g transform="translate(600 317) rotate(0)"><g transform="scale(-1 1)"><path d="M16 -8L524 -66Q540 -61 500 -55L30 23Z" stroke="#19334d" stroke-width="3" fill="#dceaf5" />
+<path d="M0 -45L186 -59 174 -52 0 -30Z" stroke="#19334d" stroke-width="3" fill="#2666ad" />
+<path d="M139 -5L139 63" stroke="#19334d" stroke-width="7" fill="none" />
+<path d="M128 39H150V75H128Z" stroke="#19334d" stroke-width="3" fill="#19334d" />
+<path d="M458 -46Q467 -18 458 24" stroke="#c45429" stroke-width="4" fill="none" />
+<path d="M458 16L458 16.8" stroke="#c45429" stroke-width="2" fill="none" />
+<path d="M458 24l-5.400000000000001 -12 10.8 -6.613092715395707e-16Z" stroke="#c45429" stroke-width="1" fill="#c45429" />
+<path d="M458 -37L458 -38.8" stroke="#c45429" stroke-width="2" fill="none" />
+<path d="M458 -46l5.3999999999999995 12 -10.8 -6.613092715395707e-16Z" stroke="#c45429" stroke-width="1" fill="#c45429" />
+</g><g transform="scale(1 1)"><path d="M16 -8L524 -66Q540 -61 500 -55L30 23Z" stroke="#19334d" stroke-width="3" fill="#dceaf5" />
+<path d="M0 -45L186 -59 174 -52 0 -30Z" stroke="#19334d" stroke-width="3" fill="#2666ad" />
+<path d="M139 -5L139 63" stroke="#19334d" stroke-width="7" fill="none" />
+<path d="M128 39H150V75H128Z" stroke="#19334d" stroke-width="3" fill="#19334d" />
+<path d="M458 -46Q467 -18 458 24" stroke="#c45429" stroke-width="4" fill="none" />
+<path d="M458 16L458 16.8" stroke="#c45429" stroke-width="2" fill="none" />
+<path d="M458 24l-5.400000000000001 -12 10.8 -6.613092715395707e-16Z" stroke="#c45429" stroke-width="1" fill="#c45429" />
+<path d="M458 -37L458 -38.8" stroke="#c45429" stroke-width="2" fill="none" />
+<path d="M458 -46l5.3999999999999995 12 -10.8 -6.613092715395707e-16Z" stroke="#c45429" stroke-width="1" fill="#c45429" />
+</g><path d="M-11 -63Q0 -276 11 -63Z" stroke="#19334d" stroke-width="3" fill="#2666ad" />
+<path d="M0 -111C-62 -94 -84 42 0 46C84 42 62 -94 0 -111Z" stroke="#19334d" stroke-width="3" fill="#fff" />
+<circle cx="0" cy="-16" r="110" fill="none" stroke="#9baebe" stroke-width="3"/><path d="M-33 -65H33L42 -46H-42Z" stroke="#19334d" stroke-width="3" fill="#2666ad" />
+<circle cx="0" cy="-8" r="20" fill="#19334d" stroke="#19334d" stroke-width="3"/><path d="M0 45L0 86" stroke="#19334d" stroke-width="7" fill="none" />
+<circle cx="0" cy="86" r="10" fill="#19334d" stroke="#19334d" stroke-width="3"/></g><text x="161" y="144" fill="#c45429" font-size="26" font-weight="700">Dihedral angle</text>
+<text x="161" y="176" fill="#c45429" font-size="26" font-weight="700">上反角</text>
+<path d="M161 195L134.2288294111823 269.9592776486896" stroke="#c45429" stroke-width="3" fill="none" />
+<path d="M131 279l-1.399159411512331 -17.489492643904125 13.561083526965659 4.843244116773449Z" stroke="#c45429" stroke-width="1" fill="#c45429" />
+<text x="1039" y="144" fill="#c45429" font-size="26" font-weight="700">Dihedral angle</text>
+<text x="1039" y="176" fill="#c45429" font-size="26" font-weight="700">上反角</text>
+<path d="M1039 195L1065.7711705888178 269.9592776486896" stroke="#c45429" stroke-width="3" fill="none" />
+<path d="M1069 279l-12.16192411545333 -12.646248527130673 13.561083526965659 -4.84324411677345Z" stroke="#c45429" stroke-width="1" fill="#c45429" />
+<path d="M32 73L1168 73" stroke="#c3d6e4" stroke-width="2" fill="none" />
+<text x="600" y="48" fill="#19334d" font-size="30" font-weight="700">Fig. 3-9   Effect of dihedral   上反角的作用</text>
+</svg>

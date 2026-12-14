@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 230" width="520" height="230">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#111"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#d32f2f"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1976d2"/>
+    </marker>
+  </defs>
+  <rect width="520" height="230" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  
+  <path d="M 159.1,98.9 L 166.8,93.4 L 173.4,92.0 L 179.8,91.3 L 186.0,91.1 L 192.2,91.1 L 198.4,91.4 L 204.5,91.9 L 210.5,92.6 L 216.5,93.4 L 222.4,94.3 L 228.4,95.4 L 234.3,96.6 L 240.1,97.9 L 246.0,99.3 L 251.8,100.8 L 257.6,102.4 L 263.3,104.0 L 269.1,105.8 L 274.8,107.6 L 280.5,109.5 L 286.2,111.5 L 291.8,113.5 L 297.5,115.6 L 303.1,117.8 L 308.7,120.0 L 314.3,122.3 L 319.9,124.7 L 325.5,127.1 L 331.0,129.6 L 336.6,132.1 L 342.1,134.7 L 347.6,137.4 L 353.1,140.1 L 358.5,142.8 L 364.0,145.7 L 369.4,148.6 L 374.8,151.5 L 380.2,154.5 L 385.6,157.6 L 391.0,160.8 L 390.8,161.4 L 385.0,159.9 L 379.2,158.4 L 373.4,157.0 L 367.5,155.6 L 361.7,154.1 L 355.9,152.8 L 350.0,151.4 L 344.2,150.0 L 338.3,148.7 L 332.5,147.4 L 326.6,146.1 L 320.7,144.8 L 314.9,143.5 L 309.0,142.3 L 303.1,141.0 L 297.2,139.8 L 291.3,138.6 L 285.4,137.4 L 279.5,136.2 L 273.6,135.1 L 267.7,133.9 L 261.8,132.7 L 255.9,131.6 L 250.1,130.4 L 244.2,129.2 L 238.3,128.0 L 232.4,126.8 L 226.5,125.6 L 220.6,124.3 L 214.8,123.0 L 208.9,121.7 L 203.1,120.3 L 197.3,118.8 L 191.5,117.2 L 185.7,115.5 L 180.0,113.7 L 174.3,111.6 L 168.8,109.2 L 163.4,106.1 L 159.1,98.9 Z" fill="#e3eaf2" stroke="#111" stroke-width="1.8"/>
+  <line x1="140" y1="94" x2="391" y2="161" stroke="#111" stroke-width="1.3"/>
+  <text x="170" y="92" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="11" fill="#111" transform="rotate(15,170,92)">Chord line 翼弦线</text>
+  <line x1="115" y1="125" x2="210" y2="125" stroke="#1976d2" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <text x="155" y="143" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="11" fill="#1976d2">Relative wind 相对风</text>
+  <text x="135" y="117" text-anchor="end" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="10.5" fill="#111">Angle of attack 迎角</text>
+  <circle cx="260" cy="126" r="4" fill="#d32f2f"/>
+  <path d="M 260,130 L 260,168" stroke="#555" stroke-width="1.2"/>
+  <text x="260" y="183" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="11" fill="#111">Centre of pressure 压力中心</text>
+  <line x1="260" y1="126" x2="260" y2="38" stroke="#111" stroke-width="2.4" marker-end="url(#arr)"/>
+  <text x="260" y="26" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#111">Lift 升力</text>
+  <line x1="260" y1="126" x2="345" y2="126" stroke="#111" stroke-width="2.4" marker-end="url(#arr)"/>
+  <text x="353" y="130" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#111">Drag 阻力</text>
+  <line x1="260" y1="126" x2="335" y2="38" stroke="#d32f2f" stroke-width="2.4" marker-end="url(#arr-red)"/>
+  <text x="342" y="42" text-anchor="start" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#d32f2f">Resultant force 合力</text>
+
+  <text x="260.0" y="220" text-anchor="middle" font-family="'Microsoft YaHei', 'PingFang SC', Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#111">Fig. 2-13 Drag acts parallel to and in the same direction as relative wind（阻力平行且同向于相对风）</text>
+</svg>
